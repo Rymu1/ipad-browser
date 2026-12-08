@@ -71,7 +71,7 @@ Rotate the token from Render's Environment tab to instantly invalidate old links
 | `WEB_USER` / `WEB_PASSWORD` | `""` | HTTP Basic-Auth on the web endpoint |
 | `ENABLE_CLIPBOARD` | `false` | Share clipboard over VNC |
 | `START_URL` | `https://www.google.com` | Brave start page |
-| `BRAVE_LANG` | `ar` | Brave UI language |
+| `BRAVE_LANG` | `en-US` | Brave UI language |
 | `BRAVE_HEAP_MB` | `128` | V8 old-space limit |
 | `BRAVE_CACHE_MB` | `200` | On-disk HTTP cache (pushes memory to disk) |
 | `BRAVE_DARK` | `true` | Force dark mode |
